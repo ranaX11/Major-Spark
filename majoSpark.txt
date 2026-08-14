@@ -1,0 +1,7 @@
+cd C:\Users\maher\Downloads\MajorSpark_app\MajorSpark_app
+backend\venv\Scripts\activate
+
+python -m backend.app
+
+cd "C:\Users\maher\Downloads\MajorSpark_app\MajorSpark_app\frontend"
+npm start
